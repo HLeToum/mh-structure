@@ -47,7 +47,7 @@
      ═══════════════════════════════════════════════════════════════════ */
   var CONFIG = {
     adsId: 'AW-18382343832',
-    ga4Id: 'G-ZLKS884MNC',
+    ga4Id: 'G-MFKT0ETBGX',          // propriete "www.mhstructure.com" du compte Analytics 395109998
     conversions: {
       devis: 'AW-18382343832/PP08CP-Irt8cEJidsb1E',  // « Envoi de formulaire de lead » — page /merci
       appel: 'AW-18382343832/hkLZCMn1pbYdEJidsb1E',   // « Annonce Appel Direct » — clic sur un numéro de téléphone
