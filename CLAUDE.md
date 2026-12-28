@@ -125,6 +125,9 @@ et le bloc « articles liés » en fin de page renseigné.
   techniques à la première occurrence.
 - Ne jamais promettre de prestation gratuite : la formule retenue est « devis gratuit sous
   48 h » (cf. commit `5cfde28`).
+- **Ne jamais publier de prix**, ni montant, ni fourchette, ni ordre de grandeur en euros, pour
+  nos prestations comme pour les travaux, même en citant une source. Expliquer ce qui fait
+  varier le coût reste possible, sans chiffre ; pour le reste, renvoyer au devis.
 - MH Structure est un bureau d'études **structure**, à distinguer explicitement des métiers
   voisins (géotechnicien, bureau de contrôle) quand le sujet s'y prête.
 - Citer les normes précisément (Eurocode 2, Eurocode 8, NF P 94-500, loi ELAN) sans inventer
