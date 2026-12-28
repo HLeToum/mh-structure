@@ -30,6 +30,9 @@ Historique des corrections :
   « intention de recherche » cale titre, introduction et FAQ sur ce que les gens tapent.
   Ajout d'une règle sur les valeurs techniques (jamais de chiffre non sourcé).
 
+- **2026-12-28** — aucun prix sur le site (décision de MH Structure) : règle ajoutée à
+  l'étape 1 bis, après une fourchette publiée puis retirée dans l'article poutre IPN.
+
 ---
 
 ```text
@@ -65,7 +68,7 @@ pour ça — elles ne sont pas optionnelles.
                   le sol. Thème sols-fondations. Mots-clés : fondation maison (95),
                   cote hors gel, semelle filante.
      28/12/2026 — Remplacer un mur porteur par une poutre IPN : ce qu'il faut
-                  vérifier. Thème bati-existant. Mots-clés : poutre IPN, prix
+                  vérifier. Thème bati-existant. Mots-clés : poutre IPN,
                   ouverture mur porteur.
      04/01/2027 — Comment reconnaître un mur porteur avant des travaux. Thème
                   bati-existant. Mots-clés : mur porteur (100), comment reconnaître
@@ -114,6 +117,9 @@ pour ça — elles ne sont pas optionnelles.
      n'est pas certaine, donne le principe sans chiffre et liste-la en tête du
      corps de la PR sous « Valeurs à sourcer avant merge ». Rappelle dans
      l'article qu'un ordre de grandeur ne remplace pas une note de calcul.
+   - AUCUN PRIX : n'écris jamais de montant, de fourchette ni d'ordre de grandeur en
+     euros, pour nos prestations comme pour les travaux, même en citant une source.
+     Pas de question « Quel est le prix » dans la FAQ. Renvoie au devis.
 
 2. RÉDIGER L'ARTICLE — conseils/<slug>.html
    Prends comme gabarit l'article existant le plus récent et respecte sa structure
