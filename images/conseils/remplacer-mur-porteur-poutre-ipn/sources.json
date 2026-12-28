@@ -1,0 +1,20 @@
+{
+  "hero.jpg": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg",
+    "licence": "CC0",
+    "auteur": "W.carter",
+    "page": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg"
+  },
+  "img-2.jpg": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_ceiling_joists_and_beams%2C_Epping%2C_Essex%2C_England.jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Acabashi",
+    "page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_ceiling_joists_and_beams%2C_Epping%2C_Essex%2C_England.jpg"
+  },
+  "img-3.jpg": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_Thos._W._Ward_Steel_Girder.jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Tim Alston",
+    "page": "https://commons.wikimedia.org/wiki/File:Early_Thos._W._Ward_Steel_Girder.jpg"
+  }
+}
