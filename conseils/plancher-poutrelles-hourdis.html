@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <script>(function(){var t=localStorage.getItem('mh-theme')||'light';document.documentElement.setAttribute('data-theme',t);})()</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F1929" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#EFF3FA" media="(prefers-color-scheme: light)">
+  <title>Plancher poutrelles-hourdis : principe, charges et limites | MH Structure</title>
+  <meta name="description" content="Plancher poutrelles-hourdis : rôle de chaque élément, charges supportées, appuis, étais, trémies et règles en zone sismique, expliqués simplement.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.mhstructure.com/conseils/plancher-poutrelles-hourdis">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Plancher poutrelles-hourdis : principe, charges et limites">
+  <meta property="og:description" content="Plancher poutrelles-hourdis : rôle de chaque élément, charges supportées, appuis, étais, trémies et règles en zone sismique, expliqués simplement.">
+  <meta property="og:image" content="https://www.mhstructure.com/images/conseils/plancher-poutrelles-hourdis/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="article:published_time" content="2026-12-28">
+  <meta property="article:author" content="MH Structure">
+  <meta property="article:section" content="Béton armé & chantier">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "image": "https://www.mhstructure.com/images/conseils/plancher-poutrelles-hourdis/hero.jpg",
+    "headline": "Plancher poutrelles-hourdis : comment il fonctionne et ce qu'il supporte",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "author": { "@type": "Organization", "name": "MH Structure", "url": "https://www.mhstructure.com" },
+    "publisher": { "@type": "Organization", "name": "MH Structure", "logo": { "@type": "ImageObject", "url": "https://www.mhstructure.com/images/logo-mh-structure.png" } },
+    "description": "Fonctionnement d'un plancher à poutrelles et hourdis : rôle des poutrelles, des hourdis et de la dalle de compression, charges supportées, portée, appuis, étaiement, trémies et zone sismique.",
+    "url": "https://www.mhstructure.com/conseils/plancher-poutrelles-hourdis"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelle charge peut supporter un plancher poutrelles-hourdis ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il supporte la charge pour laquelle il a été calculé, et aucune valeur unique ne vaut pour tous les planchers. Pour un logement, l'Eurocode 1 retient en France une charge d'exploitation de 1,5 kN/m², soit environ 150 kg par mètre carré, à laquelle s'ajoutent le poids du plancher, de la chape, du revêtement et des cloisons. Une charge concentrée, comme un mur, une grande baignoire ou un poêle de masse, doit être signalée avant le calcul."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelle est l'épaisseur d'un plancher poutrelles-hourdis ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Elle s'exprime par deux nombres : un plancher 16+4 associe des hourdis de 16 cm de haut et une dalle de compression de 4 cm, soit 20 cm au total, sans la chape ni le revêtement. La dalle de compression mesure au minimum 4 cm avec des hourdis résistants en béton ou en terre cuite, et 5 cm dans les autres cas, par exemple avec du polystyrène. L'épaisseur totale dépend surtout de la portée et des charges : elle se lit sur l'étude du plancher."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de temps faut-il laisser les étais ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il n'existe pas de durée valable pour tous les chantiers. Les étais se retirent lorsque le béton a atteint la résistance prévue par l'étude, ce qui dépend de sa composition, de la température et de la cure. Le nombre de files d'étais et leur position figurent sur le plan de pose du fabricant. En cas de doute, c'est à l'entreprise de faire confirmer la résistance du béton avant le retrait."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Peut-on percer un plancher poutrelles-hourdis ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un petit percement dans un hourdis, entre deux poutrelles, est en général possible après repérage. En revanche, il ne faut jamais couper ni entailler une poutrelle : ses aciers portent le plancher. Pour une trémie d'escalier ou un conduit de grande taille, les poutrelles interrompues doivent être reprises par un chevêtre, c'est-à-dire une poutre qui reporte leur charge sur les poutrelles voisines, et cette modification se calcule."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/png" sizes="192x192" href="../images/favicon-192.png">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="apple-touch-icon" href="../images/favicon-192.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
+  <!-- Consent Mode v2 : doit précéder toute balise Google -->
+  <script defer src="/js/consent.js"></script>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a href="/" class="logo" aria-label="MH Structure — retour accueil">
+        <span class="logo-mh" translate="no">MH</span>
+        <div class="logo-sep" aria-hidden="true"></div>
+        <span class="logo-struct" translate="no">STRUCTURE</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="/" class="nav-link">Accueil</a>
+        <a href="/prestations" class="nav-link">Prestations</a>
+        <a href="/realisations" class="nav-link">Réalisations</a>
+        <a href="/conseils" class="nav-link active" aria-current="page">Conseils</a>
+        <a href="/contact" class="nav-link">Devis</a>
+        <a href="tel:+33782883421" class="nav-phone-mobile" aria-label="Appeler MH Structure"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+33 7 82 88 34 21</a>
+      </div>
+      <a href="tel:+33782883421" class="nav-phone" aria-label="Appeler MH Structure">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="nav-phone-num">+33 7 82 88 34 21</span>
+      </a>
+      <a href="/contact" class="btn-cta nav-cta">Devis gratuit</a>
+      <button class="lang-toggle" id="langToggle" aria-label="FR | EN">
+        <span class="lt-fr">FR</span><span class="lt-sep" aria-hidden="true">|</span><span class="lt-en">EN</span>
+      </button>
+      <button id="themeToggle" class="theme-toggle" aria-label="Activer le mode sombre">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Retour -->
+    <div class="article-back-strip">
+      <div class="article-back-inner">
+        <a href="/conseils" class="article-back-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Retour aux conseils
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero article -->
+    <div class="article-hero">
+      <div class="container">
+        <nav class="article-breadcrumb" aria-label="Fil d'Ariane">
+          <a href="/">Accueil</a>
+          <span class="article-breadcrumb-sep" aria-hidden="true">/</span>
+          <a href="/conseils">Conseils</a>
+          <span class="article-breadcrumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">Plancher poutrelles-hourdis</span>
+        </nav>
+        <div class="article-meta-top">
+          <span class="article-cat">Béton armé & chantier</span>
+          <span class="article-date">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            28 décembre 2026
+          </span>
+          <span class="article-read-time">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            10 min de lecture
+          </span>
+        </div>
+        <h1 class="article-title">Plancher poutrelles-hourdis : comment il fonctionne et ce qu'il supporte</h1>
+        <p class="article-intro">Un plancher poutrelles-hourdis est porté par de petites poutres en béton parallèles, les poutrelles, entre lesquelles on pose des blocs, les hourdis, avant de couler une dalle de béton par-dessus. Il supporte la charge pour laquelle il a été calculé, qui dépend de la portée, du modèle de poutrelle et de l'usage de la pièce. Voici le rôle de chaque élément, ce que le plancher peut porter et les situations qui demandent une étude.</p>
+      </div>
+      <img
+        src="../images/conseils/plancher-poutrelles-hourdis/hero.jpg"
+        alt="Plancher en cours de construction, avec des poutrelles en béton parallèles et des hourdis posés entre elles, avant le coulage de la dalle"
+        class="article-hero-img"
+        width="1200" height="670"
+        loading="eager"
+        fetchpriority="high">
+    </div>
+
+    <!-- Corps de l'article -->
+    <div class="article-layout">
+      <div class="container">
+
+        <!-- Contenu principal -->
+        <article class="article-content">
+
+          <h2 id="s1">De quoi se compose un plancher poutrelles-hourdis</h2>
+          <p>Trois éléments travaillent ensemble. Aucun ne suffit seul, et c'est ce qui rend ce plancher à la fois léger et exigeant à la mise en oeuvre.</p>
+          <ul>
+            <li><strong>Les poutrelles</strong> sont de petites poutres en béton fabriquées en usine, posées en parallèle d'un mur à l'autre. Elles contiennent les aciers qui portent le plancher. Certaines sont en béton armé, d'autres en béton précontraint : leurs câbles d'acier ont été tendus en usine, ce qui comprime le béton à l'avance et l'aide à franchir une plus grande distance.</li>
+            <li><strong>Les hourdis</strong>, que les textes techniques appellent « entrevous », remplissent l'espace entre les poutrelles. Ils servent de coffrage au béton coulé par-dessus et évitent de couler une dalle pleine.</li>
+            <li><strong>La dalle de compression</strong> est la couche de béton coulée sur l'ensemble, avec un treillis soudé, c'est-à-dire un grillage d'acier. Elle relie toutes les poutrelles et répartit les charges de l'une à l'autre.</li>
+          </ul>
+          <p>Tant que le béton n'a pas durci, les poutrelles ne sont pas capables de porter seules le chantier : c'est la raison d'être des étais. Une fois durci, le béton coulé forme avec chaque poutrelle une poutre en forme de T. Le haut du plancher est comprimé, ce que le béton supporte bien, et le bas est tendu, ce que les aciers des poutrelles reprennent.</p>
+          <p>Ces planchers relèvent du NF DTU 23.5, paru en 2019, qui fixe les règles d'exécution des planchers à poutrelles en béton. Il s'accompagne de la norme NF P19-205 pour le calcul. Certains systèmes particuliers, comme ceux qui intègrent des rupteurs de ponts thermiques, sont encadrés par un Avis technique propre au produit.</p>
+
+          <figure class="article-img">
+            <img src="../images/conseils/plancher-poutrelles-hourdis/img-2.jpg"
+                 alt="Vue rapprochée de hourdis en béton creux emboîtés entre deux poutrelles, avec le treillis soudé posé au-dessus"
+                 width="1000" height="667" loading="lazy">
+            <figcaption>Les hourdis s'appuient sur les poutrelles et servent de coffrage. Le treillis soudé sera noyé dans la dalle de compression, qui relie l'ensemble.</figcaption>
+          </figure>
+
+
+          <h2 id="s2">Hourdis béton, terre cuite ou polystyrène : ce que cela change</h2>
+          <p>Le choix du hourdis se fait souvent sur l'isolation, mais il a aussi des conséquences sur la structure. Un hourdis dit « résistant », en béton ou en terre cuite, participe à la tenue de la dalle entre deux poutrelles. Un hourdis en polystyrène ou en matériau léger ne sert que de coffrage : la dalle de compression doit alors être plus épaisse.</p>
+
+          <table class="article-table">
+            <thead>
+              <tr>
+                <th>Type de hourdis</th>
+                <th>Dalle de compression, minimum</th>
+                <th>Poids de cette dalle</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Béton</strong></td>
+                <td>4 cm</td>
+                <td>1,0 kN/m²</td>
+              </tr>
+              <tr>
+                <td><strong>Terre cuite</strong></td>
+                <td>4 cm</td>
+                <td>1,0 kN/m²</td>
+              </tr>
+              <tr>
+                <td><strong>Polystyrène</strong></td>
+                <td>5 cm</td>
+                <td>1,25 kN/m²</td>
+              </tr>
+              <tr>
+                <td><strong>Coffrage léger (bois moulé, plastique)</strong></td>
+                <td>5 cm</td>
+                <td>1,25 kN/m²</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Épaisseurs : guide de construction parasismique des maisons individuelles CPMI-EC8, cohérentes avec le NF DTU 23.5. Poids calculés avec 25 kN/m³ pour le béton armé (NF EN 1991-1-1, annexe A). Un kilonewton par mètre carré équivaut à environ 100 kg par mètre carré.</p>
+          <p>L'écartement entre deux poutrelles ne dépasse pas 75 cm d'axe en axe dans le domaine du DTU. Au total, un plancher à hourdis pèse nettement moins qu'une dalle pleine de même épaisseur, puisqu'une partie du béton est remplacée par du vide ou un matériau léger. Une dalle pleine de 20 cm représente à elle seule 5 kN/m². Pour comparer les deux solutions, voyez notre article sur <a href="/conseils/dalle-beton-epaisseur-ferraillage"><strong>l'épaisseur et le ferraillage d'une dalle béton</strong></a>.</p>
+          <p>Le polystyrène demande une précaution supplémentaire : c'est un matériau combustible. Au-dessus d'une pièce habitée, il ne doit pas rester apparent, et le plafond placé dessous joue un rôle de protection contre l'incendie.</p>
+
+          <h2 id="s3">Ce que le plancher supporte vraiment</h2>
+          <p>La charge qu'un plancher peut porter n'est pas une propriété du produit. Elle résulte d'un calcul fait pour une portée, un écartement de poutrelles et un usage donnés. Trois familles de charges s'additionnent :</p>
+          <ul>
+            <li><strong>le poids propre</strong> du plancher : poutrelles, hourdis et béton coulé ;</li>
+            <li><strong>les charges permanentes ajoutées</strong> : chape, carrelage, cloisons, plafond ;</li>
+            <li><strong>les charges d'exploitation</strong> : occupants, meubles, objets.</li>
+          </ul>
+          <p>Ces dernières sont fixées par l'Eurocode 1 et son annexe nationale française, selon l'usage du local :</p>
+
+          <table class="article-table">
+            <thead>
+              <tr>
+                <th>Usage dans un logement</th>
+                <th>Charge à prévoir</th>
+                <th>Soit environ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Pièces d'habitation</strong></td>
+                <td>1,5 kN/m²</td>
+                <td>150 kg par m²</td>
+              </tr>
+              <tr>
+                <td><strong>Escalier</strong></td>
+                <td>2,5 kN/m²</td>
+                <td>250 kg par m²</td>
+              </tr>
+              <tr>
+                <td><strong>Balcon</strong></td>
+                <td>3,5 kN/m²</td>
+                <td>350 kg par m²</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Source : NF EN 1991-1-1/NA, tableau 6.2. Transformer un comble perdu en chambre, un séjour en local d'archives ou un garage en atelier peut donc faire sortir le plancher de ce pour quoi il a été calculé.</p>
+          <p>Les charges concentrées sont les plus piégeuses. Un mur en parpaings construit à l'étage, parallèle aux poutrelles et posé entre deux d'entre elles, charge fortement une bande étroite du plancher. L'étude prévoit alors des poutrelles jumelées, posées côte à côte sous le mur. Encore faut-il que le mur figure sur les plans au moment du calcul.</p>
+
+          <div class="article-callout">
+            <p><strong>Une charge particulière à prévoir ?</strong> Mur à l'étage, grande baignoire, poêle, bibliothèque, changement d'usage : signalez-la avant la commande des poutrelles. MH Structure établit la <a href="/note-de-calcul-beton-arme"><strong>note de calcul béton armé</strong></a> de la structure qui porte le plancher. Devis gratuit sous 48h.</p>
+          </div>
+
+          <h2 id="s4">La portée et les appuis : où se joue la solidité</h2>
+          <p>La portée est la distance entre deux appuis. À charge égale, doubler la portée multiplie par quatre l'effort de flexion dans les poutrelles. C'est aussi elle qui commande la flèche, l'affaissement du plancher en son milieu, responsable de cloisons fissurées et de carrelages qui se décollent. Nous ne donnons volontairement pas de portée maximale : elle dépend du modèle de poutrelle, de la hauteur du plancher et des charges, et un ordre de grandeur ne remplace pas une note de calcul.</p>
+          <p>Les poutrelles portent dans un seul sens. Les deux murs sur lesquels elles reposent reçoivent presque toute la charge, les deux autres presque rien. Prenons un exemple d'illustration : un plancher de 5 mètres de portée, chargé au total à 6 kN/m². Chaque mur d'appui reçoit la moitié, soit 6 × 2,5 = 15 kN par mètre, environ 1,5 tonne par mètre de mur. Ce résultat alimente ensuite la <a href="/conseils/descente-de-charges"><strong>descente de charges</strong></a> jusqu'aux fondations.</p>
+          <p>À l'extrémité, la poutrelle doit reposer suffisamment sur son support. La longueur exacte figure sur le plan de pose du fabricant. En zone sismique, le guide CPMI-EC8 demande plus de 2 cm sur un support en béton armé et plus de 5 cm sur de la maçonnerie, avec des aciers qui dépassent de la poutrelle pour s'ancrer dans le chaînage. Ces quelques centimètres suffisent rarement à eux seuls : ce sont les aciers noyés dans le béton coulé qui solidarisent la poutrelle et le mur.</p>
+
+          <h2 id="s5">Pose et étaiement : nos conseils pour le chantier</h2>
+          <p>La mise en oeuvre relève de l'entreprise de gros oeuvre, qui suit le plan de pose établi par le fabricant des poutrelles. En tant que maître d'ouvrage, vous pouvez toutefois surveiller quelques points simples :</p>
+          <ul>
+            <li><strong>Le plan de pose est sur le chantier.</strong> Il indique le modèle et la position de chaque poutrelle, les appuis et les files d'étais. Deux poutrelles de même longueur peuvent avoir des aciers différents : on ne les intervertit pas.</li>
+            <li><strong>Les étais reposent sur un support solide.</strong> Ils soutiennent les poutrelles sans les soulever. Un étai posé sur une terre meuble s'enfonce pendant le coulage.</li>
+            <li><strong>Le treillis soudé est calé.</strong> Il doit se trouver dans l'épaisseur du béton, et non à plat sur les hourdis. Notre article sur les <a href="/conseils/ferraillage-erreurs-frequentes"><strong>erreurs fréquentes de ferraillage</strong></a> explique pourquoi.</li>
+            <li><strong>Les gaines ne traversent pas la dalle de compression au hasard.</strong> Dans une dalle de moins de 5 cm, il n'est pas admis d'en noyer.</li>
+            <li><strong>Le béton n'est pas déversé en tas.</strong> Une accumulation au milieu d'une travée peut dépasser ce que les étais et les hourdis supportent à cet instant.</li>
+            <li><strong>Les étais restent en place</strong> jusqu'à ce que le béton ait atteint la résistance prévue, même si la surface paraît dure.</li>
+          </ul>
+
+          <figure class="article-img">
+            <img src="../images/conseils/plancher-poutrelles-hourdis/img-3.jpg"
+                 alt="Étais métalliques alignés sous un plancher en béton en construction, soutenant des poutres horizontales"
+                 width="1000" height="667" loading="lazy">
+            <figcaption>Les files d'étais soutiennent le plancher jusqu'au durcissement du béton. Leur nombre et leur position figurent sur le plan de pose.</figcaption>
+          </figure>
+
+
+          <h2 id="s6">Trémies, zone sismique et planchers anciens : les cas à étudier</h2>
+          <p><strong>Une ouverture dans le plancher.</strong> Un escalier ou un conduit interrompt plusieurs poutrelles. Leur charge doit être reprise par un chevêtre, une petite poutre perpendiculaire qui la reporte sur les poutrelles voisines, elles-mêmes renforcées. Prévue dès l'étude, l'opération est courante. Créée après coup, elle demande un étaiement et un calcul, comme une <a href="/conseils/ouverture-mur-porteur"><strong>ouverture dans un mur porteur</strong></a>.</p>
+          <p><strong>La zone sismique.</strong> Lors d'un séisme, le plancher joue le rôle de diaphragme : il se comporte comme un plateau rigide qui relie les murs entre eux et leur transmet les efforts horizontaux. Cela suppose une dalle de compression coulée sur toute la surface, un treillis continu et un plancher ancré dans un chaînage, c'est-à-dire une ceinture en béton armé, sur tout son pourtour. Notre article sur les <a href="/conseils/chainages-maconnerie-maison"><strong>chaînages en maçonnerie</strong></a> détaille ce principe. Le sujet est central en Guadeloupe et en Martinique, classées en zone 5, la plus exposée.</p>
+          <p><strong>Un plancher existant.</strong> Avant d'y ajouter une charge, il faut savoir de quoi il est fait : sens et écartement des poutrelles, aciers, épaisseur de béton. Au-dessus d'un vide sanitaire humide ou en bord de mer, les aciers peuvent rouiller et faire éclater le béton en sous-face. Des traces de rouille, des éclats, un plancher qui s'affaisse ou une fissure qui suit une poutrelle justifient un <a href="/diagnostic-structurel"><strong>diagnostic structurel</strong></a> avant tous travaux.</p>
+
+          <div class="article-callout">
+            <p><strong>Ne coupez jamais une poutrelle.</strong> Dans une poutrelle précontrainte, les aciers sont tendus en permanence et portent le plancher. Les sectionner, même sur un seul élément, supprime sa résistance à cet endroit. Si une poutrelle a été entaillée, faites étayer la zone et demandez un avis technique.</p>
+          </div>
+
+          <h2 id="s7">Qui calcule quoi, et le rôle de MH Structure</h2>
+          <p>Plusieurs intervenants se partagent le travail, ce qui crée parfois des oublis. Le fabricant des poutrelles, ou son bureau d'études, choisit les modèles et établit le plan de pose à partir des charges qu'on lui communique. L'entreprise pose, étaie et coule. Le bureau d'études structure s'occupe de l'ensemble dans lequel le plancher s'insère.</p>
+          <p>MH Structure est un bureau d'études structure. Pour un projet comportant ce type de plancher, nous établissons :</p>
+          <ul>
+            <li>la descente de charges, avec le sens de portée des planchers et les charges particulières ;</li>
+            <li>la note de calcul des éléments en béton armé qui portent le plancher : poutres, poteaux, linteaux, fondations ;</li>
+            <li>les <a href="/plans-coffrage-armatures"><strong>plans de coffrage et d'armatures</strong></a> correspondants ;</li>
+            <li>le diagnostic d'un plancher existant avant une transformation.</li>
+          </ul>
+          <p>Nous ne fabriquons pas les poutrelles, nous ne réalisons pas les travaux et nous ne sommes pas un bureau de contrôle.</p>
+
+          <div class="article-callout">
+            <p><strong>Un plancher à créer, à ouvrir ou à charger davantage ?</strong> Envoyez-nous vos plans, la portée entre murs et l'usage prévu. Nous vous indiquons ce que l'étude doit couvrir. Devis gratuit sous 48h.</p>
+          </div>
+
+          <h2 id="s8">Questions fréquentes</h2>
+
+          <h3>Quelle charge peut supporter un plancher poutrelles-hourdis ?</h3>
+          <p>Il supporte la charge pour laquelle il a été calculé, et aucune valeur unique ne vaut pour tous les planchers. Pour un logement, l'Eurocode 1 retient en France une charge d'exploitation de 1,5 kN/m², soit environ 150 kg par mètre carré, à laquelle s'ajoutent le poids du plancher, de la chape, du revêtement et des cloisons. Une charge concentrée, comme un mur, une grande baignoire ou un poêle de masse, doit être signalée avant le calcul.</p>
+
+          <h3>Quelle est l'épaisseur d'un plancher poutrelles-hourdis ?</h3>
+          <p>Elle s'exprime par deux nombres : un plancher 16+4 associe des hourdis de 16 cm de haut et une dalle de compression de 4 cm, soit 20 cm au total, sans la chape ni le revêtement. La dalle de compression mesure au minimum 4 cm avec des hourdis résistants en béton ou en terre cuite, et 5 cm dans les autres cas, par exemple avec du polystyrène. L'épaisseur totale dépend surtout de la portée et des charges : elle se lit sur l'étude du plancher.</p>
+
+          <h3>Combien de temps faut-il laisser les étais ?</h3>
+          <p>Il n'existe pas de durée valable pour tous les chantiers. Les étais se retirent lorsque le béton a atteint la résistance prévue par l'étude, ce qui dépend de sa composition, de la température et de la cure. Le nombre de files d'étais et leur position figurent sur le plan de pose du fabricant. En cas de doute, c'est à l'entreprise de faire confirmer la résistance du béton avant le retrait.</p>
+
+          <h3>Peut-on percer un plancher poutrelles-hourdis ?</h3>
+          <p>Un petit percement dans un hourdis, entre deux poutrelles, est en général possible après repérage. En revanche, il ne faut jamais couper ni entailler une poutrelle : ses aciers portent le plancher. Pour une trémie d'escalier ou un conduit de grande taille, les poutrelles interrompues doivent être reprises par un chevêtre, c'est-à-dire une poutre qui reporte leur charge sur les poutrelles voisines, et cette modification se calcule.</p>
+
+          <!-- Auteur -->
+          <div class="article-author-block">
+            <div class="article-author-avatar" aria-hidden="true">MH</div>
+            <div>
+              <div class="article-author-name">MH Structure</div>
+              <div class="article-author-role">Bureau d'études en ingénierie structure — Tarn & Guadeloupe</div>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="article-sidebar" aria-label="Informations complémentaires">
+
+          <!-- Widget likes -->
+          <div class="like-widget" role="region" aria-label="J'aime cet article">
+            <p class="like-widget-label">Cet article vous a été utile ?</p>
+            <button
+              class="like-btn"
+              id="like-btn"
+              data-article-id="plancher-poutrelles-hourdis"
+              aria-pressed="false"
+              aria-label="Marquer cet article comme utile"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Utile
+            </button>
+            <span class="like-count" id="like-count">0</span>
+            <p class="like-count-label" id="like-count-label">personne a trouvé cet article utile</p>
+          </div>
+
+          <!-- Sommaire -->
+          <nav class="sidebar-toc" aria-label="Sommaire de l'article">
+            <p class="sidebar-toc-title">Sommaire</p>
+            <ol>
+              <li><a href="#s1">Les trois éléments</a></li>
+              <li><a href="#s2">Le choix du hourdis</a></li>
+              <li><a href="#s3">Les charges supportées</a></li>
+              <li><a href="#s4">Portée et appuis</a></li>
+              <li><a href="#s5">Pose et étaiement</a></li>
+              <li><a href="#s6">Les cas à étudier</a></li>
+              <li><a href="#s7">Le rôle de MH Structure</a></li>
+              <li><a href="#s8">Questions fréquentes</a></li>
+            </ol>
+          </nav>
+
+          <!-- CTA -->
+          <div class="sidebar-cta">
+            <h3 class="sidebar-cta-title">Un plancher à étudier ?</h3>
+            <p class="sidebar-cta-text">Descente de charges, note de calcul béton armé et plans d'armatures des éléments qui portent votre plancher. Partout en France et dans les DOM-TOM.</p>
+            <a href="/contact" class="sidebar-cta-btn">Demander un devis gratuit</a>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <a href="/" class="footer-logo" aria-label="MH Structure — retour accueil">
+          <span class="fl-mh">MH</span>
+          <span class="fl-struct">STRUCTURE</span>
+        </a>
+        <nav class="footer-nav" aria-label="Navigation footer">
+          <div class="footer-col">
+            <div class="footer-col-title">Navigation</div>
+            <a href="/">Accueil</a>
+            <a href="/prestations">Prestations</a>
+            <a href="/realisations">Réalisations</a>
+            <a href="/conseils">Conseils</a>
+            <a href="/contact">Devis</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Prestations</div>
+            <a href="/note-de-calcul-beton-arme">Notes de Calcul</a>
+            <a href="/plans-coffrage-armatures">Plans de coffrage</a>
+            <a href="/diagnostic-sismique-guadeloupe">Diagnostic Sismique</a>
+            <a href="/attestation-parasismique-guadeloupe">Attestation PC (DOM-TOM)</a>
+            <a href="/attestation-at2-fin-de-chantier">Attestation AT2</a>
+          </div>
+          <div class="footer-col footer-col--addresses">
+            <div class="footer-col-title">Nos bureaux</div>
+            <address class="footer-address">
+              <strong>Tarn (81)</strong><br>
+              6 Bd du Rajol — 81400 Carmaux<br>
+              <a href="tel:+33782883421">+33 7 82 88 34 21</a>
+            </address>
+            <address class="footer-address">
+              <strong>Guadeloupe (971)</strong><br>
+              2049B Chemin de Caféire — 97170 Petit-Bourg<br>
+              <a href="tel:+590690374142">+590 690 37 41 42</a>
+            </address>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MH Structure. Tous droits réservés.</span>
+        <div class="footer-legal">
+          <a href="/mentions-legales">Mentions légales</a>
+          <span aria-hidden="true">·</span>
+          <a href="/politique-confidentialite">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/blog-likes.js" type="module"></script>
+  <script>
+    // Theme
+    (function(){
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggle');
+      if (!btn) return;
+      function applyTheme(t) {
+        root.setAttribute('data-theme', t);
+        localStorage.setItem('mh-theme', t);
+        btn.setAttribute('aria-label', t === 'dark' ? 'Activer le mode clair' : 'Activer le mode sombre');
+      }
+      applyTheme(root.getAttribute('data-theme') || 'light');
+      btn.addEventListener('click', () => applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
+    })();
+
+    // Navbar scroll
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // Hamburger
+    const hbg = document.getElementById('hamburger');
+    const nls = document.getElementById('navLinks');
+    hbg.addEventListener('click', () => {
+      const open = hbg.classList.toggle('open');
+      nls.classList.toggle('open', open);
+      hbg.setAttribute('aria-expanded', open);
+      hbg.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && hbg.classList.contains('open')) {
+        hbg.classList.remove('open'); nls.classList.remove('open');
+        hbg.setAttribute('aria-expanded', 'false');
+        hbg.setAttribute('aria-label', 'Ouvrir le menu');
+        hbg.focus();
+      }
+    });
+
+    // Smooth scroll sommaire
+    document.querySelectorAll('.sidebar-toc a').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href').slice(1);
+        const target = document.getElementById(id);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+<script defer src="/js/back-to-top.js"></script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+  <script defer src="/js/cookies.js"></script>
+  <script defer src="/js/tracking.js"></script>
+</body>
+</html>
